@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "title": "About Me",
+        "description": "I am a creative developer exploring the cosmos of web technologies.",
+        "details": "Specializing in React, Three.js, and immersive experiences.",
+        "color": "#00ffff"
+    },
+    {
+        "id": 2,
+        "title": "Projects",
+        "description": "A collection of interstellar missions.",
+        "details": "1. Nebula Explorer\n2. Quantum Dashboard\n3. Void Chat",
+        "color": "#0088ff"
+    },
+    {
+        "id": 3,
+        "title": "Skills",
+        "description": "Arsenal for space travel.",
+        "details": "JavaScript, Python, WebGL, GLSL, Blender.",
+        "color": "#ffaa00"
+    },
+    {
+        "id": 4,
+        "title": "Contact",
+        "description": "Signal me across the galaxy.",
+        "details": "email@example.com | twitter.com/dev",
+        "color": "#00ff88"
+    }
+]
